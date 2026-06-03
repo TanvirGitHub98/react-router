@@ -1,0 +1,16 @@
+.usercard-main{
+    border: 1px solid gray;
+    padding: 10px;
+    margin: 2px;
+    box-shadow: 2px 2px 2px 0.5px gray ;
+    border-radius: 10px;
+    width: 300px;
+    height: 200px;
+}
+.btn-show{
+    background-color: blueviolet;
+    padding: 2px;
+    border-radius: 5px;
+    color: white;
+    
+}
